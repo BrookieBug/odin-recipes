@@ -1,1 +1,1 @@
-# odin-recipes
+This is a project demonstrating my HTML skills that I have acquired. Which includes links, images, CSS!
